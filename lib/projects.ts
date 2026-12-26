@@ -10,7 +10,7 @@ export const Projects: Projects[] = [
   "TypeScript",
   "Web Socket"
     ],
-    liveLink: "https://chatidfy.adityya.dev/",
+    liveLink: "https://chat-idfy.vercel.app/",
     githubLink: "https://github.com/adityyaraj/ChatIdfy",
   },
   {
